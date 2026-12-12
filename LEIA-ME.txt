@@ -1,6 +1,6 @@
-TRACADO RP - MVP 1.0
+STEELPIPE_BR - MVP 1.0
 
-Publicação web do protótipo Traçado RP.
+Publicação web do protótipo STEELPIPE_BR.
 
 COMO USAR
 1. Abra o endereço GitHub Pages em um navegador moderno.
