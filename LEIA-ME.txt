@@ -1,0 +1,20 @@
+TRACADO RP - MVP 1.0
+
+Publicação web do protótipo Traçado RP.
+
+COMO USAR
+1. Abra o endereço GitHub Pages em um navegador moderno.
+2. Para instalar no Android, abra no Chrome e use "Adicionar à tela inicial" ou "Instalar app".
+3. Após o primeiro carregamento online, o service worker pode armazenar a interface para uso offline.
+4. Histórico e tema ficam no armazenamento local do navegador/aparelho.
+
+LIMITAÇÕES TÉCNICAS
+- MVP preliminar de apoio ao traçado; não é software de engenharia validado.
+- Confirme todos os resultados com desenho/isométrico aprovado e responsável técnico antes de fabricar.
+- Boca de lobo: interseção simplificada para ramal perpendicular e concêntrico.
+- Curva em gomos: confirme a convenção de ângulo adotada na oficina.
+- Cone: desenvolvimento geométrico concêntrico com compensação simplificada pela linha neutra.
+- Transição retangular-redonda: geratrizes estimadas, NÃO uma planificação completa pronta para corte.
+- Não considera automaticamente chanfro, reforço, folga de raiz, tolerâncias ou deformação de soldagem.
+
+Os cálculos e o histórico ficam no armazenamento local do aparelho.
